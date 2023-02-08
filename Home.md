@@ -5,7 +5,7 @@ Home Page
 - Modeling
 - Plugins
 - Rigging
-    - Controls
+    - [Controls](https://github.com/Ryanagogo/ninja_maya_tools/wiki/Control-Module)
     - Face Rig Builder
     - Rig Builder
     - Tools
